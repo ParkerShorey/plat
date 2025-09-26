@@ -1,0 +1,4 @@
+# pack-refs with: peeled fully-peeled sorted 
+677788318bec79f1ac26af30a355ff97217941ca refs/remotes/origin/main
+677788318bec79f1ac26af30a355ff97217941ca refs/remotes/origin/max
+f00a23653ccc275b6a06fe6fd2d2cf80609f610f refs/remotes/origin/parker

@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 677788318bec79f1ac26af30a355ff97217941ca Parker Shorey <parker.s.shorey@District158.org> 1758549528 -0500	branch: Created from HEAD
+677788318bec79f1ac26af30a355ff97217941ca 84e4ae257ac51ebd9156fbd07afac6da866fca1e Parker Shorey <parker.s.shorey@District158.org> 1758549575 -0500	commit: added parker branch
+84e4ae257ac51ebd9156fbd07afac6da866fca1e 84e4ae257ac51ebd9156fbd07afac6da866fca1e Parker Shorey <parker.s.shorey@District158.org> 1758549839 -0500	Branch: renamed refs/heads/parker to refs/heads/main
+84e4ae257ac51ebd9156fbd07afac6da866fca1e bb46a6db0444029da1f59bccc1c818b1bb154a2d Parker Shorey <parker.s.shorey@District158.org> 1758549964 -0500	pull --rebase origin main: Fast-forward
